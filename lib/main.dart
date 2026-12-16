@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+import 'home/views/home_page.dart';
 
 void main() {
   runApp(const HelloWorldApp());
@@ -12,15 +13,7 @@ class HelloWorldApp extends StatelessWidget {
     return MaterialApp(
       title: 'Hello World',
       debugShowCheckedModeBanner: false,
-      home: Scaffold(
-        appBar: AppBar(title: const Text('Hello World')),
-        body: const Center(
-          child: Text(
-            '헬로 월드!',
-            style: TextStyle(fontSize: 32, fontWeight: FontWeight.bold),
-          ),
-        ),
-      ),
+      home: const HomePage(),
     );
   }
 }
